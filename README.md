@@ -63,7 +63,7 @@ getfly-todo/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/getfly-todo.git
+git clone https://github.com/pulkitvs12/getfly-todo.git
 cd getfly-todo
 ```
 
